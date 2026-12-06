@@ -59,3 +59,7 @@ Sans release, HACS utilise le dernier commit de la branche par défaut, mais la 
 - Le contrôle dépend d’une connexion Internet et du service mydlink.
 - Le firmware DSP-W118 `1.05.01(3.5.6-b02)` n’a pas pu être testé ici avec un appareil réel; le premier ajout devra confirmer l’authentification et le contrôle.
 - Le protocole cloud s’appuie notamment sur les travaux de [JTechCzech/mydlink-HA-integration](https://github.com/JTechCzech/mydlink-HA-integration).
+
+## Licence
+
+Ce projet est distribué sous licence [MIT](LICENSE).
