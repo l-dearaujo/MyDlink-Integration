@@ -1,11 +1,12 @@
 {
   "domain": "mydlink",
   "name": "mydlink Smart Plug (cloud)",
-  "codeowners": [],
+  "codeowners": ["@l-dearaujo"],
   "config_flow": true,
-  "documentation": "https://github.com/JTechCzech/mydlink-HA-integration",
+  "documentation": "https://github.com/l-dearaujo/MyDlink-Integration",
+  "issue_tracker": "https://github.com/l-dearaujo/MyDlink-Integration/issues",
   "integration_type": "device",
   "iot_class": "cloud_push",
   "requirements": ["httpx[http2]>=0.27.0"],
-  "version": "0.1.1"
+  "version": "0.2.0"
 }
