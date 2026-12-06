@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to mydlink",
+        "description": "Sign in to your mydlink account. This integration uses the unofficial mydlink cloud API.",
+        "data": {
+          "username": "Email or username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The credentials were rejected by mydlink.",
+      "cannot_connect": "Could not connect to mydlink. Check the network and try again.",
+      "no_devices_found": "No supported DSP smart plug was found in this account.",
+      "unknown": "Unexpected error. Check the Home Assistant logs."
+    },
+    "abort": {
+      "already_configured": "This mydlink account is already configured."
+    }
+  }
+}

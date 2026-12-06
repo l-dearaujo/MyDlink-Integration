@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connexion à mydlink",
+        "description": "Connectez-vous à votre compte mydlink. Cette intégration utilise l’API cloud non officielle de mydlink.",
+        "data": {
+          "username": "Adresse e-mail ou identifiant",
+          "password": "Mot de passe"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "mydlink a refusé les identifiants.",
+      "cannot_connect": "Impossible de joindre mydlink. Vérifiez le réseau puis réessayez.",
+      "no_devices_found": "Aucune prise DSP compatible n’a été trouvée dans ce compte.",
+      "unknown": "Erreur inattendue. Consultez les journaux de Home Assistant."
+    },
+    "abort": {
+      "already_configured": "Ce compte mydlink est déjà configuré."
+    }
+  },
+  "entity": {
+    "switch": {
+      "plug": {
+        "name": "Prise"
+      }
+    }
+  }
+}
