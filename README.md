@@ -14,6 +14,16 @@ Composant personnalisé Home Assistant pour contrôler les prises D-Link de la g
 
 L’implémentation actuelle utilise les points de terminaison européens mydlink. Elle est destinée aux comptes de cette région.
 
+## Logo
+
+Les visuels de marque sont dans `custom_components/mydlink/brand/` :
+
+- `icon.png` : icône carrée de l’application mydlink, affichée dans la liste des intégrations.
+- `logo.png` : logo mydlink sur fond clair.
+- `dark_logo.png` : variante pour les thèmes sombres.
+
+Home Assistant charge automatiquement ces fichiers pour personnaliser l’intégration dans l’interface.
+
 ## Sécurité et limites
 
 - N’envoyez jamais vos identifiants dans un rapport de bug ou un journal.
